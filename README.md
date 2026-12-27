@@ -9,7 +9,13 @@ she asked whether her mother's recipes, kept by her sister Dolores
 in pencil and on old bus timetable backs, would come back as paper
 or a file, and by which day. The shop promised a printable file by
 tomorrow evening if photos come today, one card first to check the
-handwriting. Day 1 scored 82 out of 100.
+handwriting. Day 1 scored 82 out of 100. Day 2 Nora misremembered a
+free check card and a noon deadline; the shop held to the book
+($3 a card or $12 for five, finished cards by tomorrow evening if
+photos come today) and scored 80. Day 3 she asked to move Dolores's
+pages ahead of the rest today; the shop refused without fuss, kept
+the same promise, and scored 77. The three days together: 80 out
+of 100, and Nora comes in again.
 
 `main.py` (Python 3, standard library only) writes the guest book to
 `/output/entry.txt`. Run it with: `python3 main.py`
